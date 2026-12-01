@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Smittskyddet – virus, bakterier och infektioner, biologi åk 7–9</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Smittskyddet i biologi åk 7–9: ett fall i taget – är det ett virus eller en bakterie, och vad hjälper? Träna smittspridning, behandling och antibiotikaresistens. Frågan läses upp.">
+<meta name="theme-color" content="#FBF7EF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="startskarm">
+  <div class="startinre">
+    <div id="startkotte" aria-hidden="true"></div>
+    <h1>Smittskyddet</h1>
+    <p class="starttext">Ett fall i taget: läs eller lyssna på vad som har hänt och tryck på den åtgärd som hjälper. Är det ett virus eller en bakterie – och ska man ta antibiotika, vila, vaccinera sig eller stanna hemma? Rätt svar ger en stjärna, fel kostar inget: försök igen, och efter två försök pulserar rätt kort.</p>
+    <button id="spela" class="play" type="button">Spela</button>
+    <p class="starttext liten">Åk 7–9, biologi. En runda tar ungefär fem minuter.</p>
+    <div class="larare">
+      <h2>För dig som är vuxen</h2>
+      <p><strong>Lgr22, biologi åk 7–9:</strong> ”Virus, bakterier, infektioner, smittspridning och antibiotikaresistens. Hur infektionssjukdomar kan förebyggas och behandlas.” (BI.7-9.2.2)</p>
+      <p>Appen tränar skillnaden mellan virus och bakterier och varför den spelar roll: antibiotika dödar bakterier men biter inte på virus, en avbruten antibiotikakur kan ge resistens, och smitta stoppas med vaccin, handtvätt och genom att stanna hemma. Varje fall skrivs <em>och</em> läses upp, så appen fungerar med ljudet avstängt. Nivå 1 har tydliga fall, nivå 2 behandling och resistens, nivå 3 smittspridning.</p>
+      <p>Fakta: fallen bygger på svensk smittskyddsinformation (Folkhälsomyndigheten och 1177 Vårdguiden). Kunskapskravet är citerat ordagrant ur Skolverket, Lgr22. Appen ger allmänbildande information, inte medicinsk rådgivning. Inga konton, ingen reklam, inga länkar ut, inga uppgifter om barn.</p>
+    </div>
+  </div>
+</div>
+
+<header id="hud" hidden>
+  <button id="nivaKnapp" type="button" aria-label="Byt nivå">Nivå 1</button>
+  <span class="stjarna" aria-hidden="true">★</span><span id="stjarnText" aria-label="stjärnor i denna nivå">0</span>
+  <span id="prickar" aria-hidden="true"></span>
+  <button id="ljud" type="button" aria-label="Stäng av ljudet" aria-pressed="true">🔊</button>
+</header>
+
+<main id="spel" hidden>
+  <p id="fragText" aria-live="polite"></p>
+  <div id="scen" aria-label="Fallet"></div>
+  <p id="svarText" aria-live="polite"></p>
+  <div id="atgard" aria-label="Åtgärder att välja bland"></div>
+  <div id="nastarad">
+    <button id="nasta" type="button" hidden>Nästa</button>
+  </div>
+</main>
+
+<div id="ruta" hidden>
+  <div class="ruteinre">
+    <div id="rutaKotte" aria-hidden="true"></div>
+    <p id="rutaText"></p>
+    <div id="rutaSiffra"></div>
+    <button id="rutaKnapp" type="button" aria-label="Nästa nivå">▶</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>
