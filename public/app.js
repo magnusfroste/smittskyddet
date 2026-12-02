@@ -28,20 +28,23 @@ function tala(text) {
 const SCEN = {
   /* hals: huvud i profil med röd hals */
   hals: () => `<svg viewBox="0 0 140 120" role="img" aria-label="En hals">
-    <rect x="34" y="86" width="72" height="30" rx="8" fill="#EAD9BC"/>
-    <path d="M52 34 a26 26 0 1 0 -4 52 h30 v-38 a26 26 0 0 0 -26 -14z" fill="#F0D9B0"/>
-    <circle cx="42" cy="52" r="5" fill="#2C2A26"/>
-    <path d="M40 70 q12 10 22 4" stroke="#B98A5A" stroke-width="3" fill="none" stroke-linecap="round"/>
-    <ellipse cx="78" cy="60" rx="12" ry="20" fill="#D6554A"/>
-    <circle cx="86" cy="46" r="7" fill="#C9453D"/><circle cx="86" cy="74" r="7" fill="#C9453D"/>
+    <rect x="34" y="96" width="72" height="22" rx="8" fill="#EAD9BC"/>
+    <rect x="54" y="66" width="32" height="34" fill="#F0D9B0"/>
+    <circle cx="70" cy="42" r="30" fill="#F0D9B0"/>
+    <path d="M58 34 l6 4 M82 34 l-6 4" stroke="#2C2A26" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="60" cy="42" r="3.5" fill="#2C2A26"/><circle cx="80" cy="42" r="3.5" fill="#2C2A26"/>
+    <path d="M60 60 q10 -7 20 0" stroke="#B98A5A" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <ellipse cx="70" cy="82" rx="12" ry="10" fill="#D6554A"/>
+    <g stroke="#C9453D" stroke-width="3" stroke-linecap="round"><path d="M46 78 l-10 -4"/><path d="M46 88 l-10 4"/><path d="M94 78 l10 -4"/><path d="M94 88 l10 4"/></g>
   </svg>`,
   /* nasa: ansikte med näsa och små droppar */
   nasa: () => `<svg viewBox="0 0 140 120" role="img" aria-label="Ett ansikte med nysningar">
-    <circle cx="66" cy="58" r="40" fill="#F0D9B0"/>
-    <circle cx="52" cy="48" r="5" fill="#2C2A26"/><circle cx="80" cy="48" r="5" fill="#2C2A26"/>
-    <path d="M66 56 q10 6 4 14 q-6 4 -10 0z" fill="#E0BE8C"/>
-    <path d="M52 76 q14 10 28 0" stroke="#B98A5A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-    <g fill="#7FB6D9"><circle cx="112" cy="52" r="5"/><circle cx="124" cy="64" r="4"/><circle cx="114" cy="76" r="3.4"/></g>
+    <circle cx="56" cy="60" r="40" fill="#F0D9B0"/>
+    <path d="M38 46 q6 -6 12 0 M62 46 q6 -6 12 0" stroke="#2C2A26" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="60" cy="62" rx="9" ry="8" fill="#E2786B"/>
+    <ellipse cx="56" cy="82" rx="10" ry="7" fill="#8A4A3A"/>
+    <g stroke="#7FB6D9" stroke-width="2.5" stroke-linecap="round"><path d="M74 58 l14 -6"/><path d="M76 64 l16 0"/><path d="M74 70 l14 6"/></g>
+    <g fill="#7FB6D9"><circle cx="98" cy="48" r="4"/><circle cx="104" cy="62" r="5"/><circle cx="98" cy="78" r="4"/><circle cx="116" cy="54" r="3.4"/><circle cx="120" cy="70" r="3"/><circle cx="128" cy="60" r="2.4"/></g>
   </svg>`,
   /* sar: ett sår med plåster */
   sar: () => `<svg viewBox="0 0 140 120" role="img" aria-label="Ett sår med plåster">
@@ -65,20 +68,21 @@ const SCEN = {
   /* mat: tallrik med kyckling */
   mat: () => `<svg viewBox="0 0 140 120" role="img" aria-label="En tallrik">
     <circle cx="70" cy="62" r="46" fill="#EFE6D6"/><circle cx="70" cy="62" r="34" fill="#FBF7EF"/>
-    <path d="M58 60 q-10 -14 6 -18 q16 -4 18 10 q2 12 -10 14 q-12 2 -14 -6z" fill="#D9A05B"/>
-    <path d="M80 50 q8 -6 12 2" stroke="#FBF7EF" stroke-width="4" fill="none" stroke-linecap="round"/>
-    <path d="M50 80 q20 10 40 0" stroke="#C9BBA4" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M44 70 q-6 -24 16 -28 q18 -2 22 14 q2 8 -6 14 q-14 8 -32 0z" fill="#C98A47"/>
+    <path d="M52 54 q6 -6 14 -4" stroke="#E4B680" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <rect x="74" y="64" width="20" height="8" rx="3" fill="#FBF7EF" stroke="#C9BBA4" stroke-width="2" transform="rotate(28 84 68)"/>
+    <circle cx="94" cy="78" r="5" fill="#FBF7EF" stroke="#C9BBA4" stroke-width="2"/><circle cx="98" cy="72" r="5" fill="#FBF7EF" stroke="#C9BBA4" stroke-width="2"/>
   </svg>`,
   /* spruta: vaccinspruta */
   spruta: () => `<svg viewBox="0 0 140 120" role="img" aria-label="En spruta">
-    <rect x="18" y="50" width="16" height="20" rx="4" fill="#9CCFE6"/>
-    <rect x="34" y="34" width="12" height="52" rx="4" fill="#BFD8E6"/>
-    <rect x="46" y="30" width="52" height="60" rx="8" fill="#FBF7EF" stroke="#9CB6C4" stroke-width="4"/>
-    <rect x="52" y="46" width="40" height="28" rx="4" fill="#7FB6D9" opacity=".65"/>
-    <rect x="46" y="52" width="6" height="16" fill="#9CB6C4"/>
-    <rect x="98" y="52" width="18" height="16" rx="4" fill="#BFD8E6"/>
-    <path d="M116 60 h16" stroke="#6E7F8A" stroke-width="4" stroke-linecap="round"/>
-    <g fill="#7FB6D9"><circle cx="130" cy="70" r="3"/><circle cx="126" cy="78" r="2.4"/></g>
+    <rect x="8" y="44" width="8" height="32" rx="3" fill="#6E7F8A"/>
+    <rect x="16" y="56" width="26" height="8" fill="#9CB6C4"/>
+    <rect x="40" y="38" width="6" height="44" rx="2" fill="#9CB6C4"/>
+    <rect x="46" y="48" width="56" height="24" rx="4" fill="#FBF7EF" stroke="#9CB6C4" stroke-width="3"/>
+    <rect x="62" y="51" width="38" height="18" rx="2" fill="#7FB6D9" opacity=".65"/>
+    <g stroke="#6E7F8A" stroke-width="2"><path d="M60 48 v8"/><path d="M70 48 v6"/><path d="M80 48 v8"/><path d="M90 48 v6"/></g>
+    <path d="M102 56 h8 v8 h-8z" fill="#BFD8E6"/>
+    <path d="M110 60 h24" stroke="#6E7F8A" stroke-width="2.5" stroke-linecap="round"/>
   </svg>`
 };
 
